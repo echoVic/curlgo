@@ -71,6 +71,14 @@ go tool mygo build -platform darwin/arm64 -sign - -skip-notarize -skip-dmg
 
 [键盘快捷键](docs/keyboard-shortcuts.md) · [声明式断言](docs/assertions.md) · [响应变量提取](docs/response-extraction.md) · [机密变量](docs/project-secrets.md) · [可选 Agent 技能](docs/agent-skill.md) · [CHANGELOG](CHANGELOG.md)
 
+## 打赏
+
+如果CurlGo帮到了你，可以扫码请我喝杯咖啡，金额随意。
+
+<img src="https://curlgo.echovic.com/assets/support/wechat.png" alt="微信收款码" width="200">
+
+打赏为自愿馈赠，不提供任何商品或服务，也不解锁任何功能。
+
 ## 许可
 
 [MIT](LICENSE)。依赖许可随应用包附带。

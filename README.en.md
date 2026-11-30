@@ -71,6 +71,14 @@ When changing the CLI, also run `go vet ./cmd/curlgo ./internal/...`, `go test .
 
 [Keyboard shortcuts](docs/keyboard-shortcuts.md) · [Declarative assertions](docs/assertions.md) · [Response extraction](docs/response-extraction.md) · [Project secrets](docs/project-secrets.md) · [Optional agent skill](docs/agent-skill.md) · [Changelog](CHANGELOG.md)
 
+## Support
+
+If CurlGo is useful to you, feel free to buy me a coffee — any amount is welcome.
+
+<img src="https://curlgo.echovic.com/assets/support/wechat.png" alt="WeChat Pay QR code" width="200">
+
+Tips are voluntary gifts — they do not buy goods or services and do not unlock any features.
+
 ## License
 
 [MIT](LICENSE). Dependency licenses ship with the app.
